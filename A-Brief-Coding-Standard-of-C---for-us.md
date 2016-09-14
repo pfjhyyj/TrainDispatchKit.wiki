@@ -182,6 +182,19 @@ class SomeClass {
 } // namespace XXYY
 ```
 
+> You may not use a using-directive to make all names from a namespace available.
+
+```c++
+// never use...
+using namespace std;
+// or
+using namespace XXYY;
+
+// use...
+using std::vector;
+using XXLL::SomeClass;
+```
+
 ### Header Files
 
 #### self-contained headers
@@ -291,6 +304,23 @@ vector<int> v2 = {1, 2};  // Good -- v starts initialized.
 
 AcceptPair(std::make_pair(1, 2));
 AcceptPair({1, 2}); // using braced initializer list
+```
+
+### Range For
+
+use range based `for` when possible, for example:
+```c++
+std::vector<int> v{/* data */};
+
+// use...
+for (auto element : v) {
+    // do something with element
+}
+
+// instead of...
+for (auto iter = begin(v); iter != end(v); ++iter) {
+    // do something with *iter
+}
 ```
 
 ### Lambda expressions
