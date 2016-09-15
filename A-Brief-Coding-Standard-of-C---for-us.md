@@ -347,7 +347,7 @@ Always use `nullptr` for pointer that point to nothing, instead of `NULL` or `0`
 
 ### Integer Types
 
-> <cstdint> defines types like int16_t, uint32_t, int64_t, etc. You should always use those in preference to short, unsigned long long and the like, when you need a guarantee on the size of an integer. Of the C integer types, only int should be used. When appropriate, you are welcome to use standard types like size_t and ptrdiff_t.
+> `cstdint` defines types like int16_t, uint32_t, int64_t, etc. You should always use those in preference to short, unsigned long long and the like, when you need a guarantee on the size of an integer. Of the C integer types, only int should be used. When appropriate, you are welcome to use standard types like size_t and ptrdiff_t.
 
 In short, use `int32_t` or `int64_t` when you want to use `int`, `uint32_t` or `uint64_t` or `size_t` when you want to use `unsigned`
 
